@@ -1,0 +1,82 @@
+<!DOCTYPE HTML>
+<HTML>
+  <head>
+    <title>20260406수업</title>
+  </head>
+  <style>
+    h1 {
+      color: #34495e;
+    }
+
+    .p_back {
+      text-align: center;
+      line-height: 40px;
+      margin-top: 10px;
+      background-color: #ecf0f1;
+      color: #2c3e50;
+      border: 1px solid #bdc3c7;
+    }
+
+    .p_back2 {
+      font-size: 18px;
+      font-weight: bold;
+      color: #7f8c8d;
+    }
+
+    ul li {
+      float: left;
+      width: 160px;
+      list-style: none;
+    }
+
+    .id_title, .tooltip {
+      position: relative;
+    }
+
+    .tooltiptext {
+      visibility: hidden;
+      position: absolute;
+      z-index: 1;
+      width: 140px;
+      height: auto;
+      background-color: #34495e;
+      border-radius: 4px;
+      padding: 10px;
+      color: #ffffff;
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+      top: 30px;
+      left: 0;
+    }
+
+    .tooltip:hover .tooltiptext {
+      visibility: visible;
+    }
+
+    input {
+      width: 140px;
+      height: 24px;
+      border: 1px solid #bdc3c7;
+    }
+  </style>
+
+  <body>
+    <h1>로그인</h1>
+    <p class="p_back">
+      로그인하려면&nbsp;아이디&nbsp;패스워드를&nbsp;넣으세요<br>
+      &gt;<a href="https://www.syu.ac.kr/" target="_blank">삼육대학교</a>&lt;
+    </p>
+    
+    <ul style="list-style: none; width: 350px; padding: 0;">
+      <li class="id_title tooltip">아이디
+        <span class="tooltiptext">아이디는 학번을 입력하세요</span>
+      </li>
+      <li class="tooltip" style="cursor: help;">패스워드
+        <span class="tooltiptext">패스워드는 대문자,소문자,특수문자,숫자를 조합하여 입력하세요</span>
+      </li>
+      <li><input type="text" name="user id"></li>
+      <li><input type="password" name="password"></li>
+    </ul>
+
+    <br style="clear:both;">
+  </body>
+</HTML>
